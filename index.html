@@ -1,0 +1,121 @@
+# Kebijakan Privasi (Privacy Policy) — KANO
+
+**Terakhir Diperbarui:** 2 Agustus 2026  
+**Aplikasi:** KANO — *Empowering Character, Enabling Change.*  
+**Pengembang:** Nurul Ilham (`nurul.iiilham@gmail.com`)  
+
+---
+
+> ### 🚨 PENAFIAN HUKUM & NON-AFILIASI PEMERINTAH (GOVERNMENT NON-AFFILIATION DISCLAIMER)
+> 
+> **Aplikasi KANO adalah perangkat lunak independen yang dikembangkan secara mandiri.** Aplikasi ini **SAMA SEKALI TIDAK BERAFILIASI, TIDAK DIBIAYAI, TIDAK DIKELOLA, DAN TIDAK MEMILIKI HUBUNGAN RESMI** dengan Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Kemendikbudristek), Dinas Pendidikan Daerah, maupun instansi/kedinasan pemerintah Republik Indonesia terkait.
+> 
+> Seluruh konten, fitur, dan tata kelola yang ada di dalam aplikasi ini diperuntukkan secara murni untuk membantu manajemen ketertiban internal sekolah secara mandiri (*Bring Your Own Backend*).
+
+---
+
+## 1. Pendahuluan
+Kami di **KANO** menghargai dan berkomitmen penuh untuk melindungi privasi serta keamanan data pribadi seluruh pengguna kami, termasuk Administrator Kesiswaan, Guru, Tim Bimbingan Konseling (BK), Pengurus OSIS, Siswa, serta Orang Tua/Wali Murid.
+
+Dokumen Kebijakan Privasi ini menjelaskan secara transparan bagaimana kami mengumpulkan, menggunakan, menyimpan, mengelola, serta melindungi data Anda saat menggunakan aplikasi **KANO** (baik versi Web maupun aplikasi Android).
+
+Dokumen ini disusun untuk mematuhi regulasi perlindungan data yang berlaku di Republik Indonesia (**Undang-Undang No. 27 Tahun 2022 tentang Perlindungan Data Pribadi / UU PDP**) serta **Kebijakan Pengembang Google Play Console**.
+
+---
+
+## 2. Data Yang Kami Kumpulkan
+Untuk menjalankan fungsi utama pengelolaan kedisiplinan dan pembinaan karakter di sekolah, aplikasi KANO mengumpulkan beberapa kategori data sebagai berikut:
+
+### a. Informasi Profil & Akun Pengguna
+- **Data Identitas Pengguna:** Nama Lengkap, Alamat Email, NIP (Nomor Induk Pegawai), NIK, NISN, serta Foto Profil/Avatar Pengguna.
+- **Peran & Hak Akses Pengguna (*User Role*):** Kesiswaan (Admin), Guru / Wali Kelas, Tim BK, Pengurus OSIS, atau Orang Tua.
+
+### b. Data Kedisiplinan & Pembinaan Siswa
+- **Data Identitas Siswa:** Nama Lengkap Siswa, Nomor Induk Siswa Nasional (NISN), Kelas, dan Jurusan/Program Keahlian.
+- **Catatan Pelanggaran:** Jenis pelanggaran, tanggal kejadian, bobot poin pelanggaran, bukti foto kejadian, lokasi, serta catatan penanganan dari Guru/BK.
+- **Dokumen Pembinaan & SP:** Surat Peringatan (SP-1, SP-2, SP-3) dalam bentuk berkas PDF, Notulensi Pembinaan Orang Tua (*Visitation Logs*), dan histori pemutihan poin positif (*Redemption Claims*).
+
+### c. Data Orang Tua / Wali Murid
+- Nama Orang Tua/Wali dan Nomor WhatsApp/Telepon untuk pengiriman tautan publik Kartu Kendali Kedisiplinan Siswa (*Parent Portal Access*).
+
+### d. Informasi Media & Berkas yang Diunggah
+- Foto bukti pelanggaran dan foto avatar profil yang diunggah pengguna. **Semua berkas gambar diubah secara otomatis menjadi format WebP berukuran kompresi tinggi** untuk efisiensi penyimpanan dan perlindungan privasi data.
+
+---
+
+## 3. Tujuan Penggunaan Data
+Data yang dikumpulkan **HANYA DIGUNAKAN** untuk kepentingan administrasi ketertiban dan pembinaan siswa internal sekolah, antara lain:
+1. Menghitung akumulasi poin kedisiplinan siswa secara *real-time*.
+2. Memfasilitasi proses verifikasi aduan pelanggaran antara Pengurus OSIS, Guru, dan BK.
+3. Mencetak dokumen Surat Peringatan (SP) dan Notulensi Pembinaan Orang Tua.
+4. Menyediakan Kartu Kendali Kedisiplinan Siswa yang transparan bagi Orang Tua/Wali Murid.
+5. Mengirimkan notifikasi pembinaan melalui WhatsApp Gateway / Email.
+
+---
+
+## 4. Jaminan Tanpa Iklan & Tanpa Penjualan Data
+Kami memegang teguh komitmen integritas data pendidikan:
+- ❌ **TIDAK MENJUAL DATA:** Kami **TIDAK PERNAH** menjual, menyewakan, mentransfer, atau membagikan data pribadi siswa, guru, atau orang tua kepada pihak ketiga commercial, periklanan, atau broker data.
+- ❌ **BEBAS IKLAN PIHAK KETIGA:** Aplikasi KANO bebas dari SDK periklanan (*Ad-Free*) dan bebas dari penjejak perilaku pengguna (*Zero Behavioral Ad Tracking*).
+
+---
+
+## 5. Arsitektur Penyimpanan Data (*Bring Your Own Backend - BYOB*)
+Aplikasi KANO mendukung arsitektur **Bring Your Own Backend (BYOB)** menggunakan teknologi Supabase Cloud:
+- Seluruh data sekolah (data siswa, nilai poin, dokumen SP) disimpan di dalam proyek database cloud yang dikonfigurasi dan dimiliki secara penuh oleh instansi sekolah yang bersangkutan.
+- Pengembang aplikasi KANO tidak memiliki akses komersial atas basis data internal sekolah Anda.
+
+---
+
+## 6. Izin Perangkat (*Device Permissions*) pada Perangkat Android
+Aplikasi KANO memerlukan beberapa izin perangkat Android berikut untuk menjalankan fiturnya secara optimal:
+
+| Izin Perangkat | Jenis Izin | Tujuan Penggunaan |
+| :--- | :--- | :--- |
+| **Kamera** | `android.permission.CAMERA` | Mengambil foto bukti kejadian pelanggaran secara langsung di lapangan dan memindai QR Code. |
+| **Penyimpanan / Media** | `READ_EXTERNAL_STORAGE` / `WRITE_EXTERNAL_STORAGE` | Memilih foto dari galeri HP dan mengunduh berkas Surat Peringatan (PDF) ke perangkat. |
+| **Akses Jaringan** | `android.permission.INTERNET` | Mengirim data terenkripsi ke server cloud Supabase sekolah. |
+
+---
+
+## 7. Kebijakan Penghapusan Akun & Data (*Account & Data Deletion Policy*)
+Sesuai dengan Kebijakan Google Play Console dan UU PDP, **setiap pengguna memiliki hak penuh untuk meminta atau melakukan penghapusan akun serta data pribadinya kapan saja.**
+
+### Cara Melakukan Penghapusan Akun:
+1. **Melalui Aplikasi (Mandiri):**
+   - Buka menu **Profil Saya** `->` **Pengaturan Keamanan** `->` Tekan **Hapus Akun Saya**.
+   - Sistem akan menghapus profil pengguna, avatar, dan sesi aktif secara permanen.
+2. **Melalui Formulir Publik (Tanpa Login):**
+   - Pengguna dapat mengajukan permintaan penghapusan akun publik melalui laman resmi aplikasi pada menu `/account-deletion`.
+3. **Melalui Permintaan Email / WhatsApp:**
+   - Kirimkan email permintaan penghapusan akun ke **`nurul.iiilham@gmail.com`** atau WhatsApp ke **`081213633608`** dengan mencantumkan nama lengkap dan email/NIP yang terdaftar. Permintaan akan diproses dalam waktu maksimal 3x24 jam.
+
+---
+
+## 8. Keamanan Data (*Data Security*)
+Kami menerapkan standar keamanan teknis terkini untuk melindungi data Anda dari akses tidak sah, pengubahan, atau kebocoran:
+- **Enkripsi dalam Transit (TLS/HTTPS):** Seluruh lalu lintas data antara aplikasi dan server cloud dilindungi enkripsi SSL/TLS 256-bit.
+- **Row-Level Security (RLS):** Pembatasan akses basis data tingkat baris di Supabase untuk memastikan setiap peran pengguna hanya dapat membaca/menulis data sesuai wewenangnya.
+- **Konversi WebP:** Kompresi otomatis dan sterilisasi metadata foto yang diunggah.
+
+---
+
+## 9. Hak Akses Orang Tua (*Parent Portal Access*)
+Akses Orang Tua dibuat menggunakan Tautan Bertoken khusus (*Tokenized Public Link*). Fitur ini mengisolasi tampilan sehingga **Orang Tua hanya dapat melihat data 1 anak kandungnya saja**, tanpa dapat melihat data siswa lain, dan tanpa memiliki akses ke bagian administrasi sistem.
+
+---
+
+## 10. Perubahan Kebijakan Privasi
+Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu untuk menyesuaikan dengan pembaruan fitur atau perubahan regulasi hukum. Perubahan akan dipublikasikan pada halaman ini dengan memperbarui tanggal **Terakhir Diperbarui**.
+
+---
+
+## 11. Informasi Pengembang & Kontak Resmi
+Jika Anda memiliki pertanyaan, saran, atau permintaan terkait Kebijakan Privasi dan Perlindungan Data ini, silakan hubungi pengembang resmi KANO melalui:
+
+- **Pengembang Utama:** Nurul Ilham
+- **Email Dukungan / Privacy Officer:** nurul.iiilham@gmail.com
+- **WhatsApp Layanan:** 081213633608
+
+---
+*© 2026 KANO. All rights reserved. KANO — Empowering Character, Enabling Change.*
